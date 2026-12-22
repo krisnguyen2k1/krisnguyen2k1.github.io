@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-08-12T02:57:43.193Z",
+  "generatedAt": "2026-12-22T17:19:26.867Z",
   "summary": {
-    "total": 107,
-    "passed": 107,
+    "total": 106,
+    "passed": 106,
     "failed": 0
   },
   "checks": [
@@ -415,11 +415,6 @@
       "name": "out/am-bang-tu/index.html is preserved",
       "passed": true,
       "evidence": "out/am-bang-tu/index.html"
-    },
-    {
-      "name": "out/ban-do-chien-luoc/index.html is preserved",
-      "passed": true,
-      "evidence": "out/ban-do-chien-luoc/index.html"
     },
     {
       "name": "out/.nojekyll is preserved",

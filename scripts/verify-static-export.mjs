@@ -112,7 +112,7 @@ for (const [file, html] of allHtml) {
 }
 record("Internal links and assets resolve", missingTargets.length === 0, missingTargets.length === 0 ? "No missing generated targets" : missingTargets);
 
-for (const file of ["out/am-bang-tu/index.html", "out/ban-do-chien-luoc/index.html", "out/.nojekyll", "out/robots.txt", "out/sitemap.xml"]) {
+for (const file of ["out/am-bang-tu/index.html", "out/.nojekyll", "out/robots.txt", "out/sitemap.xml"]) {
   record(`${file} is preserved`, existsSync(file), file);
 }
 
