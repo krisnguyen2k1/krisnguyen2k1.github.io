@@ -10,7 +10,7 @@ Original rebuild: pull request #3, merged into `main` on 12 August 2026.
 
 - Pull request #3 introduced the Next.js rebuild and was merged into `main` on 12 August 2026.
 - The production site is the statically exported Next.js build deployed from `main` through GitHub Actions.
-- The static export verification script currently checks 107 required conditions.
+- The static export verification script currently checks 106 required conditions.
 - Three case-study routes remain unlinked and `noindex` until their evidence gates are closed.
 - The public CV is linked from the site; the internal Obstacle Challenge file and workplace photographs are not in the public build.
 
@@ -136,7 +136,6 @@ There is deliberately no public upload form. Repository review is the publicatio
 | `/work/role-based-learning-paths/` | Built, unlinked, `noindex, nofollow` |
 | `/work/marriott-culture-week/` | Built, unlinked, `noindex, nofollow` |
 | `/am-bang-tu/` | Preserved legacy route |
-| `/ban-do-chien-luoc/` | Preserved legacy route |
 
 ## Deployment and rollback
 
